@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Physics \u0026 Science Quiz Challenge",
+  "description": "Dynamic interaction quiz app featuring 30-second question timers, real-time score tracking, pass/fail evaluation, animated progress bars, next question transitions, and AI quiz generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
